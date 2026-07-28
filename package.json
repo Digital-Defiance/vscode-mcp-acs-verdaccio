@@ -681,7 +681,7 @@
   "dependencies": {
     "@ai-capabilities-suite/mcp-client-base": "^1.0.2",
     "@ai-capabilities-suite/vscode-shared-status-bar": "1.0.23",
-    "js-yaml": "^4.1.0"
+    "js-yaml": "^4.3.0"
   },
   "devDependencies": {
     "@secretlint/secretlint-formatter-sarif": "^11.5.0",
